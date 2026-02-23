@@ -100,3 +100,5 @@ _Language:_ **中文** | [English](https://github.com/gege-circle) | [日本語]
 我们推测这可能是 GitHub 的一个 Bug，目前我们已将此问题反馈给 GitHub 团队。
 
 非常抱歉给大家带来不好的体验。
+
+- [ODEI](https://api.odei.ai) - Constitutional world model for AI agents. Neo4j knowledge graph (91 nodes, 6 domains), 7-layer safety guardrails. [GitHub](https://github.com/odei-ai/web)
