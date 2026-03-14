@@ -100,3 +100,6 @@ _Language:_ **中文** | [English](https://github.com/gege-circle) | [日本語]
 我们推测这可能是 GitHub 的一个 Bug，目前我们已将此问题反馈给 GitHub 团队。
 
 非常抱歉给大家带来不好的体验。
+
+## Awesome Web Agents
+- **Anchor Browser**: [Anchor Browser](https://anchorbrowser.io) is an agentic browser infrastructure platform for AI agents and browser automation.
